@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+type: software
+message: "If you use this Lean 4 formalization, witnesses, or LRAT certificates, please cite this release."
+title: "Conflict-Free Open-Neighborhood Colorings of Kneser Graphs: Complete K(n,3) Classification, Improved Quadratic Thresholds, and Pure Init-Only Lean 4 Formalization"
+version: "1.0.0"
+date-released: "2026-12-30"
+license: MIT
+repository-code: "https://github.com/waydelyle/kneser-conflict-free-k3-classification-lean4"
+authors:
+  - family-names: Lyle
+    given-names: Wayde
+    affiliation: "Independent (Isle of Man)"
+    orcid: "https://orcid.org/0009-0002-3379-4540"
+keywords:
+  - Kneser graphs
+  - conflict-free coloring
+  - open-neighborhood coloring
+  - Lean 4
+  - LRAT
+  - SAT certificates
+  - extremal combinatorics
+  - Steiner designs

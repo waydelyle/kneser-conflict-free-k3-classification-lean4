@@ -1,0 +1,62 @@
+{
+  "title": "Conflict-Free Open-Neighborhood Colorings of Kneser Graphs: Complete K(n,3) Classification, Improved Quadratic Thresholds, and Pure Init-Only Lean 4 Formalization",
+  "upload_type": "software",
+  "publication_date": "2026-12-30",
+  "version": "1.0.0",
+  "license": "MIT",
+  "description": "Complete exact classification of unrestricted partial and full open-neighborhood conflict-free colorings for all Kneser graphs K(n,3) (n >= 6), exact values and narrowed intervals for K(n,4), improved quadratic asymptotic thresholds P(n,k) = k + 1 and F(n,k) = k + 2 for all k >= 4 and n >= 2k^2 - k formalized in pure Init-only Lean 4.37.1, 56 verified coloring witnesses, and 50 independently replayable pure-RUP LRAT refutation certificates.",
+  "creators": [
+    {
+      "name": "Lyle, Wayde",
+      "affiliation": "Independent (Isle of Man)",
+      "orcid": "0009-0002-3379-4540"
+    }
+  ],
+  "keywords": [
+    "Kneser graphs",
+    "conflict-free coloring",
+    "open-neighborhood coloring",
+    "CFON",
+    "Lean 4",
+    "LRAT",
+    "SAT certificates",
+    "extremal combinatorics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:1910.00863",
+      "relation": "cites",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2105.08693",
+      "relation": "cites",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "10.1007/s00453-024-01227-2",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1002/jcd.1011",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:0809.3117",
+      "relation": "cites",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "10.5281/zenodo.25789968",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://github.com/shrey-u-shah/CFON-Coloring-of-Kneser-Graphs",
+      "relation": "cites",
+      "scheme": "url"
+    }
+  ]
+}

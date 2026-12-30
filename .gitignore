@@ -1,0 +1,13 @@
+lean/.lake/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+*.o
+*.out
+scripts/two
+scripts/tri
+scripts/search
+scripts/trim
+scripts/walk
+scripts/long
